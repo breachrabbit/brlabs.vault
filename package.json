@@ -1,0 +1,7 @@
+{
+  "name": "brlabs-vault",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "ts-node cmd/vault/main.ts"
+  }
+}
